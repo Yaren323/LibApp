@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "VZe/+aL6xYg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Yaren\\source\\repos\\LibApp\\LibApp.Data\\LibApp.Data.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Yaren\\.nuget\\packages\\microsoft.net.sdk.compilers.toolset\\9.0.302\\microsoft.net.sdk.compilers.toolset.9.0.302.nupkg.sha512"
+  ],
+  "logs": []
+}
